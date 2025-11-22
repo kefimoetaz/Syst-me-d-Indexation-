@@ -1,0 +1,4 @@
+Python est un langage de programmation très populaire.
+Il est utilisé pour le développement web, l'analyse de données et l'intelligence artificielle.
+Python est facile à apprendre et possède une syntaxe claire.
+De nombreux développeurs choisissent Python pour leurs projets.

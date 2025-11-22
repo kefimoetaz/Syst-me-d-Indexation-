@@ -1,0 +1,4 @@
+Le développement web nécessite la connaissance de plusieurs langages.
+HTML et CSS sont essentiels pour créer des pages web.
+JavaScript permet d'ajouter de l'interactivité aux sites web.
+Le développement web est un domaine en constante évolution.
